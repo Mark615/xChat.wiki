@@ -16,7 +16,7 @@ xchat.msg - Basicpermission
 
 xchat.reply - Basicpermission
 
-### For /whitelist
+### For /whitelist (xwhitelist, wlist)
 
 xchat.whitelist - Basicpermission
 
@@ -26,7 +26,7 @@ xchat.whitelist.set - add, remove element from list
 
 xchat.whitelist.check - check if player is on lis
 
-### For /blacklist
+### For /blacklist (xblacklist, blist)
 
 xchat.blacklist - Basicpermission
 
