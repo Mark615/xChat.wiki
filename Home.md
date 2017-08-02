@@ -4,11 +4,11 @@ xChat is a Minecraft plugin from xSeries.
 ## Support
 xChat work perfect together with:
 
-[xPermission](https://github.com/Mark615/xChat/xPermission)
+[xPermission](https://github.com/Mark615/xPermission)
 
-[xApi](https://github.com/Mark615/xChat/xApi) - needed for maintenance function
+[xApi](https://github.com/Mark615/xApi) - needed for maintenance function
 
-[xSignin](https://github.com/Mark615/xChat/xSingn) - needed for maintenance function
+[xSignin](https://github.com/Mark615/xSingIn) - needed for maintenance function
 
 ## Soon
 * functions
