@@ -10,7 +10,8 @@ xChat work perfect together with:
 
 [xSignin](https://github.com/Mark615/xChat/xSingn) - needed for maintenance function
 
-
+## Soon
+* functions
 
 ## Help
 [Permissions](https://github.com/Mark615/xChat/wiki/Permissions)
