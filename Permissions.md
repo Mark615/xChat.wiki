@@ -1,3 +1,7 @@
+### Basic
+xchat.chat.color - Allow player to color chat
+
+
 ### For /xbroadcast (xbr, br, broadcast)
 
 xchat.broadcast - Basicpermission
