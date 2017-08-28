@@ -11,6 +11,9 @@ this is the maintenance modt it will be displayed automaticly when maintenance m
 ## format
 
 %ip% - places playername in the modt
+
 %players% - server player count
+
 %ln% - line break
+
 %v% - bukkit version
