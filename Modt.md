@@ -8,7 +8,7 @@ Here you can list as many informations you like
 
 this is the maintenance modt it will be displayed automaticly when maintenance mode is switched on from xSignIn
 
-##format
+## format
 
 %ip% - places playername in the modt
 %players% - server player count
